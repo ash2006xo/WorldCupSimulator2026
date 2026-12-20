@@ -1,10 +1,3 @@
-# ============================================================  
-# Student : Narges Farhangi                         
-# Student ID : [ 404131043 ]                        
-# Project : World Cup Simulator 2026  
-# Date : 31.6.1405
-# ============================================================  
-  
 """  
 World Cup 2026 Simulator  
   
@@ -33,15 +26,15 @@ def main():
 
     while True:
         print(Fore.YELLOW + "=" * 60)
-        print(Fore.CYAN + "🏆 WORLD CUP 2026 SIMULATOR 🏆")
+        print(Fore.CYAN + " WORLD CUP 2026 SIMULATOR ")
         print(Fore.YELLOW + "=" * 60)
-        print(Fore.CYAN + "[1] 📂 Load Teams")
-        print(Fore.CYAN + "[2] 🎲 Draw Groups")
-        print(Fore.CYAN + "[3] ⚽ Play Group Stage")
-        print(Fore.CYAN + "[4] 🏆 Simulate Tournament")
-        print(Fore.CYAN + "[5] 📊 Championship Statistics")
-        print(Fore.CYAN + "[6] 🥇 Knockout Bracket")
-        print(Fore.CYAN + "[7] 🚪 Exit")
+        print(Fore.CYAN + "[1]  Load Teams")
+        print(Fore.CYAN + "[2]  Draw Groups")
+        print(Fore.CYAN + "[3]  Play Group Stage")
+        print(Fore.CYAN + "[4]  Simulate Tournament")
+        print(Fore.CYAN + "[5]  Championship Statistics")
+        print(Fore.CYAN + "[6]  Knockout Bracket")
+        print(Fore.CYAN + "[7]  Exit")
 
         choice = input(Fore.MAGENTA + "Choose an option (1-7): ").strip()
 
@@ -72,7 +65,7 @@ def main():
                 continue
             champion = sim.run_full_simulation()
             print(Fore.YELLOW + "\n" + "="*60)
-            print(Fore.CYAN + "              🏆 WORLD CHAMPION 🏆")
+            print(Fore.CYAN + "               WORLD CHAMPION ")
             print(Fore.YELLOW + "="*60)
             print()
             print(Fore.GREEN + f"\n   Champion: {champion.name}")
